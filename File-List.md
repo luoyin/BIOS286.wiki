@@ -70,4 +70,52 @@
 | 76h   | HDISK_INT     |
 | 400h  | TOS           |
 | 500h  | MFG_TEST_RTN  |
-| 7C00h | BOOT_LOCN    |
+| 7C00h | BOOT_LOCN     |
+
+####2.1.2 ROM BIOS DATA####
+ADDR=0040:0000 (400H)
+| ADDR | DATA | STRUCT |
+|------|------|--------|
+| 400h | RS232_BASE | DW, DW, DW, DW |
+| 410h | PRINTER_BASE | DW, DW, DW, DW |
+| 420h | EQUIP_FLAG   | DW |
+| 424h | MFG_TST      | DB |
+| 426h | MEMORY_SIZE  | DW |
+| 42Ah | MFG_ERR_FLAG | DB, DB |
+| 42Dh | KB_FLAG      | DB |
+| 430h | KB_FLAG_1    | DB |
+| 432h | ALT_INPUT    | DB |
+| 434h | BUFFER_HEAD  | DW |
+| 438h | BUFFER_TAIL  | DW |
+| 43Ch | KB_BUFFER    | DW*16 |
+| 47Ch | SEEK_STATUS  | DB |
+| 47Eh | MOTOR_STATUS | DB |
+| 480h | MOTOR_COUNTD | DB |
+| 482h | DSKETTE_STATUS | DB |
+| 484h | NEC_STATUS   | DB*7 |
+| 492h | CRT_MODE     | DB |
+| 494h | CRT_COLS     | DW |
+| 498h | CRT_LEN      | DW |
+| 49Ch | CRT_START    | DW |
+| 4A0h | CURSOR_POSN  | DW*8 |
+| 4C0h | CURSOR_MODE  | DW |
+| 4C4h | ACTIVE_PAGE  | DB |
+| 4C6h | ADDR_6845    | DW |
+| 4CAh | CRT_MODE_SET | DB |
+| 4CCh | CRT_PALETTE  | DB |
+| 4CEh | IO_ROM_INIT  | DW |
+| 4D2h | IO_ROM_SEG   | DW |
+| 4D6h | INTR_FLAG    | DW |
+| 4DAh | TIMER_LOW    | DW |
+| 4DEh | TIMER_HIGH   | DW |
+| 4E0h | TIMER_OFL    | DB |
+| 4E2h | BIOS_BREAK   | DB |
+| 4E4h | RESET_FLAG   | DW |
+| 4E8h | DISK_STATUS1 | DB |
+| 4EAh | HF_NUM       | DB |
+| 4ECh | CONTROY_BYTE | DB |
+| 4EEh | PORT_OFF     | DB |
+| 4F0h | PRINT_TIM_OUT | DB, DB, DB, DB |
+| 4F8h | RS232_TIM_OUT | DB, DB, DB, DB |
+
+
