@@ -47,3 +47,27 @@
   * POST5, SYSINIT1
 * test6.asm
   * BOOT_STRAP_1, POST6, STGTST_CNT, ROM_ERR, XMIT_8042
+
+##2. RAM Address Map##
+###2.1 DESG.INC###
+####2.1.1 INTERRUPT VECTOR####
+| VEC | INT |
+|-----|-----|
+| 0   | STG_LOC0      |
+| 2   | NMI_PTR       |
+| 5   | INT5_PTR      |
+| 8   | INT_PTR       |
+| 10  | VIDEO_INT     |
+| 13  | ORG_VECTOR    |
+| 18  | BASIC_PTR     |
+| 1D  | PARM_PTR      |
+| 1E  | DISK_POINTER  |
+| 1F  | EXT_PTR       |
+| 40  | DISK_VECTOR   |
+| 41  | HF_TBL_VEC    |
+| 46  | HF1_TBL_VEC   |
+| 70  | SLAVE_INT_PTR |
+| 76  | HDISK_INT     |
+| 400 | TOS           |
+| 500 | MFG_TEST_RTN  |
+| 7C00 | BOOT_LOCN    |
