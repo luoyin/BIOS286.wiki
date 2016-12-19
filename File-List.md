@@ -2,9 +2,13 @@
 * orgs.asm
   * 
 * diskette.asm
+  * DISK_INT_1, SEEK, DSKETTE_SETUP, DISKETTE_IO_1
 * disk.asm
+  * DISK_IO, DISK_SETUP, HD_INT
 * keybd.asm
+  * K16, KEYBOARD_IO_1, KB_INT_1, SND_DATA
 * printer.asm
+  * PRINTER_IO_1
 * rs232.asm
 * video.asm
 * bios.asm
