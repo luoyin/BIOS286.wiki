@@ -74,30 +74,31 @@
 
 ####2.1.2 ROM BIOS DATA####
 ADDR=0040:0000 (400H)
+
 | ADDR | DATA | STRUCT |
 |------|------|--------|
 | 400h | RS232_BASE | DW, DW, DW, DW |
-| 410h | PRINTER_BASE | DW, DW, DW, DW |
-| 420h | EQUIP_FLAG   | DW |
-| 424h | MFG_TST      | DB |
-| 426h | MEMORY_SIZE  | DW |
-| 42Ah | MFG_ERR_FLAG | DB, DB |
-| 42Dh | KB_FLAG      | DB |
-| 430h | KB_FLAG_1    | DB |
-| 432h | ALT_INPUT    | DB |
-| 434h | BUFFER_HEAD  | DW |
-| 438h | BUFFER_TAIL  | DW |
-| 43Ch | KB_BUFFER    | DW*16 |
-| 47Ch | SEEK_STATUS  | DB |
-| 47Eh | MOTOR_STATUS | DB |
-| 480h | MOTOR_COUNTD | DB |
-| 482h | DSKETTE_STATUS | DB |
-| 484h | NEC_STATUS   | DB*7 |
-| 492h | CRT_MODE     | DB |
-| 494h | CRT_COLS     | DW |
-| 498h | CRT_LEN      | DW |
-| 49Ch | CRT_START    | DW |
-| 4A0h | CURSOR_POSN  | DW*8 |
+| 408h | PRINTER_BASE | DW, DW, DW, DW |
+| 410h | EQUIP_FLAG   | DW |
+| 412h | MFG_TST      | DB |
+| 413h | MEMORY_SIZE  | DW |
+| 415h | MFG_ERR_FLAG | DB, DB |
+| 417h | KB_FLAG      | DB |
+| 418h | KB_FLAG_1    | DB |
+| 419h | ALT_INPUT    | DB |
+| 41Ah | BUFFER_HEAD  | DW |
+| 41Ch | BUFFER_TAIL  | DW |
+| 41Eh | KB_BUFFER    | DW*16 |
+| 43Eh | SEEK_STATUS  | DB |
+| 43Fh | MOTOR_STATUS | DB |
+| 440h | MOTOR_COUNTD | DB |
+| 441h | DSKETTE_STATUS | DB |
+| 442h | NEC_STATUS   | DB*7 |
+| 449h | CRT_MODE     | DB |
+| 44Ah | CRT_COLS     | DW |
+| 44Ch | CRT_LEN      | DW |
+| 44Eh | CRT_START    | DW |
+| 45Eh | CURSOR_POSN  | DW*8 |
 | 4C0h | CURSOR_MODE  | DW |
 | 4C4h | ACTIVE_PAGE  | DB |
 | 4C6h | ADDR_6845    | DW |
