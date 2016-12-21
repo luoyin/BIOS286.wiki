@@ -75,38 +75,56 @@
 ####2.1.2 ROM BIOS DATA####
 ADDR=0040:0000 (400H)
 
+#####2.1.2.1 BASIS#####
 | ADDR | DATA | STRUCT |
 |------|------|--------|
-| 400h | RS232_BASE | DW, DW, DW, DW |
+| 400h | RS232_BASE   | DW, DW, DW, DW |
 | 408h | PRINTER_BASE | DW, DW, DW, DW |
-| 410h | EQUIP_FLAG   | DW |
-| 412h | MFG_TST      | DB |
-| 413h | MEMORY_SIZE  | DW |
-| 415h | MFG_ERR_FLAG | DB, DB |
-| 417h | KB_FLAG      | DB |
-| 418h | KB_FLAG_1    | DB |
-| 419h | ALT_INPUT    | DB |
-| 41Ah | BUFFER_HEAD  | DW |
-| 41Ch | BUFFER_TAIL  | DW |
-| 41Eh | KB_BUFFER    | DW*16 |
-| 43Eh | SEEK_STATUS  | DB |
-| 43Fh | MOTOR_STATUS | DB |
-| 440h | MOTOR_COUNTD | DB |
-| 441h | DSKETTE_STATUS | DB |
-| 442h | NEC_STATUS   | DB*7 |
-| 449h | CRT_MODE     | DB |
-| 44Ah | CRT_COLS     | DW |
-| 44Ch | CRT_LEN      | DW |
-| 44Eh | CRT_START    | DW |
-| 45Eh | CURSOR_POSN  | DW*8 |
-| 4C0h | CURSOR_MODE  | DW |
-| 4C4h | ACTIVE_PAGE  | DB |
-| 4C6h | ADDR_6845    | DW |
-| 4CAh | CRT_MODE_SET | DB |
-| 4CCh | CRT_PALETTE  | DB |
-| 4CEh | IO_ROM_INIT  | DW |
-| 4D2h | IO_ROM_SEG   | DW |
-| 4D6h | INTR_FLAG    | DW |
+| 410h | EQUIP_FLAG   | DW             |
+| 412h | MFG_TST      | DB             |
+| 413h | MEMORY_SIZE  | DW             |
+| 415h | MFG_ERR_FLAG | DB, DB         |
+
+#####2.1.2.2 KEYBOARD#####
+| ADDR | DATA         | STRUCT         |
+|------|--------------|----------------|
+| 417h | KB_FLAG      | DB             |
+| 418h | KB_FLAG_1    | DB             |
+| 419h | ALT_INPUT    | DB             |
+| 41Ah | BUFFER_HEAD  | DW             |
+| 41Ch | BUFFER_TAIL  | DW             |
+| 41Eh | KB_BUFFER    | DW*16          |
+
+#####2.1.2.3 DISKETTE#####
+| ADDR | DATA         | STRUCT         |
+|------|--------------|----------------|
+| 43Eh | SEEK_STATUS  | DB             |
+| 43Fh | MOTOR_STATUS | DB             |
+| 440h | MOTOR_COUNTD | DB             |
+| 441h | DSKETTE_STATUS | DB           |
+| 442h | NEC_STATUS   | DB*7           |
+
+#####2.1.2.4 VIDEO#####
+| ADDR | DATA         | STRUCT         |
+|------|--------------|----------------|
+| 449h | CRT_MODE     | DB             |
+| 44Ah | CRT_COLS     | DW             |
+| 44Ch | CRT_LEN      | DW             |
+| 44Eh | CRT_START    | DW             |
+| 45Eh | CURSOR_POSN  | DW*8           |
+| 46Eh | CURSOR_MODE  | DW             |
+| 470h | ACTIVE_PAGE  | DB             |
+| 471h | ADDR_6845    | DW             |
+| 473h | CRT_MODE_SET | DB             |
+| 474h | CRT_PALETTE  | DB             |
+
+#####2.1.2.5 POST and BIOS WORD DATA#####
+| ADDR | DATA         | STRUCT         |
+|------|--------------|----------------|
+| 475h | IO_ROM_INIT  | DW             |
+| 477h | IO_ROM_SEG   | DW             |
+| 479h | INTR_FLAG    | DW             |
+
 | 4DAh | TIMER_LOW    | DW |
 | 4DEh | TIMER_HIGH   | DW |
 | 4E0h | TIMER_OFL    | DB |
